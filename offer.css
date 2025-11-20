@@ -1,0 +1,93 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0e0e2c; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.offer-card {
+    width: 300px;
+    background: linear-gradient(145deg, #ffffff, #f0f0f0); 
+    border-radius: 12px;
+    overflow: hidden; 
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4); 
+    text-align: center;
+    border: 3px solid #ff5733;
+}
+
+
+.header {
+    background-color: #ff5733; 
+    color: white;
+    padding: 15px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.1em;
+}
+
+.header h3 {
+    margin: 0;
+}
+
+
+.content {
+    padding: 20px;
+}
+
+.offer-headline {
+    color: #333;
+    font-size: 1.2em;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+
+.price-box {
+    margin: 15px 0;
+}
+
+.original-price {
+    color: #999;
+    font-size: 1.1em;
+    text-decoration: line-through; 
+    margin-right: 10px;
+}
+
+.discount-price {
+    color: #008000; 
+    font-size: 2.5em;
+    font-weight: bold;
+    display: block; 
+    line-height: 1.2;
+}
+
+.savings-text {
+    color: #008000;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+
+.book-button {
+    display: block;
+    padding: 12px 20px;
+    background-color: #ffc300; 
+    color: #333;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    border: 2px solid #ff5733;
+}
+
+.book-button:hover {
+    background-color: #e6b800;
+    transform: translateY(-2px); 
+}
